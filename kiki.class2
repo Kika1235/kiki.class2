@@ -1,0 +1,33 @@
+#include <string>
+#include <iostream>
+
+class Pessoa {
+	
+	public:
+		std:: string nome;
+		int idade;
+		float conta_bancaria;
+	
+	
+};
+
+int main() {
+	
+	Pessoa naosei;
+	std::cout << "Digite o nome da pessoa: ";
+    std::getline(std::cin, naosei.nome);
+    
+    std::cout << "Digite a idade da pessoa: ";
+    std::cin >> naosei.idade;
+    
+	std::cout << "Digite a conta bancária da pessoa: ";
+    std::cin >> naosei.conta_bancaria;
+     
+     
+     
+    std::cout << "O nome digitado foi: " << naosei.nome << std::endl;
+    std::cout << "A idade digitada foi: " << naosei.idade << std::endl;
+    std::cout << "A conta bancária digitada foi: " << naosei.conta_bancaria << std::endl;
+    
+    return 0;
+}    
